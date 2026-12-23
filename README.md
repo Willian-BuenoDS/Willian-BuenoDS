@@ -121,11 +121,16 @@ digital products.
 
 <div align="center">
 
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Willian-BuenoDS&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics"/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Willian-BuenoDS&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
+
 [View my GitHub contributions](https://github.com/Willian-BuenoDS)
 
 </div>
 
 ---
+
 
 <div align="center">
 
