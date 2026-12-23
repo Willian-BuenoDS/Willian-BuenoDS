@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06080d"/>
+      <stop offset="100%" stop-color="#15283d"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#263c50" stroke-width="0.5"/>
+    </pattern>
+    <linearGradient id="line">
+      <stop offset="0%" stop-color="#0b111b"/>
+      <stop offset="50%" stop-color="#67b8ff"/>
+      <stop offset="100%" stop-color="#0b111b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#grid)" opacity="0.45"/>
+  <circle cx="640" cy="160" r="140" fill="none" stroke="#67b8ff" opacity="0.08"/>
+  <circle cx="640" cy="160" r="190" fill="none" stroke="#67b8ff" opacity="0.05"/>
+  <text x="640" y="115" text-anchor="middle" fill="#8da7bf" font-family="Arial" font-size="16" letter-spacing="7">DIGITAL PRODUCT BUILDER</text>
+  <text x="640" y="183" text-anchor="middle" fill="#f4f7fb" font-family="Arial" font-weight="bold" font-size="58" letter-spacing="5">WILLIAN BUENO</text>
+  <rect x="390" y="208" width="500" height="2" fill="url(#line)"/>
+  <text x="640" y="250" text-anchor="middle" fill="#a5bfd7" font-family="Arial" font-size="19" letter-spacing="3">AI / SAAS / AUTOMATION / INNOVATION</text>
+</svg>
